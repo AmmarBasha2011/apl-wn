@@ -1,0 +1,20 @@
+{
+  "name": "wn",
+  "package": "wn",
+  "version": "1.0.0",
+  "title": "مكتبة wn — مكتبة wn للغة APL للغة APL",
+  "description": "مكتبة wn للغة APL. كلمات عربية للغة APL تلف حزمة wn.",
+  "entry": "wn_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wn"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wn"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wn"
+}
