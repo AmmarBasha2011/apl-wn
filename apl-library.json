@@ -3,7 +3,7 @@
  "package": "wn",
  "version": "1.0.0",
  "title": "مكتبة wn للغة APL",
- "description": "مكتبة wn للغة APL. كلمات عربية للغة APL تلف حزمة wn.",
+ "description": "الوصول إلى قواعد WordNet بأسماء عربية: المعاني والعلاقات.",
  "entry": "wn_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
